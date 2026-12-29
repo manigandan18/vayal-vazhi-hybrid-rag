@@ -309,6 +309,42 @@ flowchart LR
 
 This picture shows part of one scheme.
 
+### The real graph in Neo4j
+
+Screenshots from Neo4j Aura, made with the read-only queries below. Colours: dark teal = scheme, purple = benefit, green = farmer group, blue = officer, tan = state.
+
+**One scheme:** Replacement of Old Pumpsets, with its 4 officers, 5 benefits and the farmer group each benefit is for.
+
+![One scheme in Neo4j](screenshots/neo4j_one_scheme.png)
+
+```cypher
+MATCH p = (s:PaddyScheme)-[*1..2]->(x)
+WHERE s.name CONTAINS 'Pumpsets'
+RETURN p
+```
+
+**One officer:** the Assistant Executive Engineer and the 4 schemes they handle. This is how the app answers "Which schemes does the Assistant Executive Engineer handle?"
+
+![One officer and their schemes in Neo4j](screenshots/neo4j_officer_schemes.png)
+
+```cypher
+MATCH p = (s:PaddyScheme)-[:CONTACT]->(o:Officer)
+WHERE o.name CONTAINS 'Assistant Executive Engineer'
+OPTIONAL MATCH q = (s)-[:GIVES]->(b:SchemeBenefit)-[:FOR]->(g:FarmerGroup)
+OPTIONAL MATCH r = (s)-[:IN_STATE]->(t:State)
+RETURN p, q, r
+```
+
+**The whole paddy graph:** each star is one state with its schemes around it.
+
+![The whole paddy graph in Neo4j](screenshots/neo4j_full_graph.png)
+
+```cypher
+MATCH p = (s:PaddyScheme)-[r]->(x)
+RETURN p
+LIMIT 300
+```
+
 | Node | Example |
 |---|---|
 | `PaddyScheme` | Replacement of Old Pumpsets with New Pumpsets |
