@@ -1,0 +1,6 @@
+A search for this farmer's question found nothing useful.
+Write the question again in simple English, using other common words for the same need.
+Do not change what the farmer is asking for. If the question names a scheme, keep that name.
+Reply with only the new question.
+
+Question: {question}

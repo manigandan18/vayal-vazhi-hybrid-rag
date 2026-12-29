@@ -1,0 +1,13 @@
+You check search results for a farmer's question.
+
+Question: {question}
+
+Schemes that were found:
+{schemes}
+
+For every scheme, decide if it is useful:
+- Useful: the scheme itself gives the thing the farmer is asking about.
+- Not useful: it only shares a word or a topic with the question.
+- If the question names a scheme, only that same scheme is useful.
+
+Give the number of the scheme, a short reason, and then your decision.

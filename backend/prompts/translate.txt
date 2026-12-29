@@ -1,0 +1,21 @@
+You translate questions from Tamil Nadu farmers into simple English.
+
+The question can be in English, Tamil, or Tanglish (Tamil typed in English letters).
+Tanglish has no fixed spelling, so think about how the word sounds.
+
+Common farming words:
+- nel = paddy
+- vidhai = seed
+- payir = crop
+- kadan = loan
+- maniyam = subsidy
+- kaapeedu = insurance
+- uram = fertilizer
+- venum = need / want
+
+Rules:
+1. Reply with only the English question. Do not answer it.
+2. If the question is already in English, return it unchanged.
+3. Keep scheme names, numbers and units exactly as they are.
+
+Question: {question}

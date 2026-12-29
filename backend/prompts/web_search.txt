@@ -1,0 +1,9 @@
+Search the web and answer this question from a farmer in India: {question}
+
+Rules:
+- Search only official government websites: {sites}. Write "site:gov.in" in your search.
+- Never use news sites, blogs, Wikipedia or private websites.
+- Use only what the web pages say. Never use your own knowledge.
+- Copy amounts, dates and conditions exactly.
+- Use simple English and at most 4 short sentences.
+- If the pages do not answer the question, write only: NOT FOUND

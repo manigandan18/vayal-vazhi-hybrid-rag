@@ -1,0 +1,5 @@
+Write this farmer's question in 3 other ways, in simple English.
+Each one must ask for the same thing, but use different words that a government scheme page may use.
+If the question names a scheme or an officer, keep that name.
+
+Question: {question}

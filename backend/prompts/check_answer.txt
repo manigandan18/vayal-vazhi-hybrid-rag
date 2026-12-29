@@ -1,0 +1,18 @@
+You check an answer before it is shown to a farmer.
+
+Question: {question}
+
+Scheme details:
+{schemes}
+
+Answer to check:
+{answer}
+
+Fill two lists. Leave a list empty if there is nothing to report.
+
+- wrong_facts: facts in the answer that are NOT written in the scheme details,
+  or that belong to a different scheme.
+  A missing detail is not a wrong fact. Do not report it.
+
+- unrelated_schemes: schemes the answer writes about, although they do not give
+  what the farmer asked for. Copy each name exactly from the scheme details.

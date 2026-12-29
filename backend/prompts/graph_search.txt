@@ -1,0 +1,19 @@
+A farmer asked a question about farming schemes. Choose what to look up in our database.
+
+Schemes in the database:
+{schemes}
+
+Officers in the database:
+{officers}
+
+Question: {question}
+
+Fill in:
+- schemes: the names, copied exactly from the list, that can answer this question.
+  Choose by what the farmer needs: a loan, a seed, a machine, insurance and so on.
+  Put the best match first. One or two are usually enough, and never more than 4.
+  Leave out a scheme if you are not sure it answers the question.
+  If the question asks for a scheme that is not in the list, choose none.
+- farmer_group: the farmer's group, only if the question says it. Otherwise "Any".
+- officer: one name, copied exactly from the list, only if the question is about that officer.
+  Otherwise leave it empty.

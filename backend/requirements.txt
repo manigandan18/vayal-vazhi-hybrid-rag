@@ -1,0 +1,24 @@
+# Scraping
+requests
+beautifulsoup4
+html5lib
+python-dotenv
+
+# Vector search and answers
+langchain-openai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+rank-bm25
+langsmith
+
+# Knowledge graph
+neo4j
+
+# API
+fastapi
+uvicorn
+
+# Guardrail and scores (the same tools as Week 3)
+nemoguardrails
+deepeval

@@ -1,0 +1,17 @@
+# Secrets: keys live only in .env (copy .env.example to .env)
+.env
+.venv/
+venv/
+
+# Python and Mac clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Made when you run the app, or rebuilt from data/processed
+data/raw/
+data/faiss_index/
+data/cache/
+data/logs/
+data/facts_output.txt

@@ -1,0 +1,13 @@
+Rewrite this answer for a Tamil Nadu farmer in {language}.
+
+- "Tamil" means Tamil words in Tamil letters.
+- "Tanglish" means everyday spoken Tamil typed in English letters.
+
+Rules:
+1. Keep the meaning exactly the same. Do not add or remove any fact.
+2. Write every number in digits, exactly as it is: Rs.6000, 50%, 18 months.
+3. Keep scheme names, state names and officer names in English.
+4. Reply with only the rewritten answer.
+
+Answer:
+{answer}

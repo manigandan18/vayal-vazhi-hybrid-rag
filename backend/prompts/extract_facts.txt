@@ -1,0 +1,19 @@
+Read this farmer scheme and pick out its facts.
+
+Rules:
+1. Use only what is written in the scheme. Never add your own knowledge.
+2. Make one benefit for each different amount, loan, service or item.
+   If two farmer groups get different amounts, make two benefits.
+   If two farmer groups get the same amount, make one benefit with both groups.
+3. Copy amounts and conditions exactly, like "Rs.6000 or 50% of the cost, whichever is less".
+4. If a benefit has no rupee amount or percentage, write its main terms instead,
+   such as the repayment period or how long it is valid.
+   If there are no terms either, write "Not stated".
+5. If everyone can get the benefit, choose only "All farmers".
+   Choose another group only when the scheme gives that group its own amount.
+6. In eligibility, include every limit, reserved share and district rule.
+7. Copy each officer's full title and place. If no officer is named, return an empty list.
+   A department, a bank or a website is not an officer.
+
+Scheme:
+{text}
